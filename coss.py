@@ -1,11 +1,9 @@
 A   
    PRESENTATION 
 ON
-DATA REUSE
-FOR
 ALTERNATE ASSESSMENT
 M.YASHWANTH    23VE1A05G3
-
 ACADEMIC YEAR : 2025-2026 
 Introduction to Data Reuse
 test
+welcome to devops
