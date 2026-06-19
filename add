@@ -1,0 +1,5 @@
+It helps reduce repeated memory access and redundant computations.
+
+In compiler design, data reuse is achieved through optimization techniques.
+
+It improves program execution speed and system performance
